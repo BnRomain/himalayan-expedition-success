@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Changed
+
+- Dependabot: every update, major ones included, merges automatically once the required checks pass, and its pull requests no longer request a review (the files it updates have no code owner)
+
 ## [1.1.0] - 2026-09-15
 
 ### Changed

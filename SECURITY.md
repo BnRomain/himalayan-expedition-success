@@ -35,7 +35,7 @@ The scripts read plain CSV files only and never unpickle data. As this is an edu
 ## Security Measures
 
 * **CodeQL** code scanning on Python and GitHub Actions for every pull request and every push to `main`.
-* **Dependabot** version updates for the Python dependencies (pinned in `requirements*.txt`) and the GitHub Actions, plus Dependabot security updates. Patch and minor updates are merged automatically only once the required checks of `main` have passed.
+* **Dependabot** version updates for the Python dependencies (pinned in `requirements*.txt`) and the GitHub Actions, plus Dependabot security updates. Every update, major ones included, is merged automatically, and only once the required checks of `main` have passed.
 * **Dependency review** blocks pull requests that introduce dependencies with known vulnerabilities of moderate severity or higher.
 * **Secret scanning** with push protection.
 * **Least privilege**: the workflows only get read access to the repository, except the Dependabot auto-merge workflow, which needs to write to pull requests.
